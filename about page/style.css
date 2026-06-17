@@ -1,0 +1,88 @@
+nav{
+    background-color: black;
+}
+
+.nav-btn{
+    text-decoration: none;
+    color: white;
+}
+
+.nav-btn:hover{
+    color: rgb(0, 89, 255);
+    font-size: 102%;
+    transition: all 0.3s ease;
+}
+
+.logo-nav{
+    width: 9%;
+}
+
+ul{
+    display: flex; gap: 30%;
+    list-style: none; color: white;
+    font-size: 120%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.btn{
+    font-size: 105%;
+}
+ 
+.about{
+    background-color: black;
+    padding: 5% 0% 10% 0%;
+}
+
+.about-main{
+    border-radius: 20px;
+    box-shadow: 1px -2px 20px rgb(0, 89, 255);
+}
+
+.para-container{
+    padding-left: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.527);
+    border-left: 4px solid rgb(0, 89, 255);
+    border-radius: 10px;
+}
+
+
+.about-heading{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.email{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.footer-right{
+    margin-left: 17%;
+    width: 40%;
+}
+
+.linkedin{
+    width: 13%;
+    height: 7%;
+}
+.github{
+    width: 13%;
+    height: 5%;
+}
+.insta{
+    width: 15%;
+    height: 7%;
+    translate: -3% -7.5%;
+}
+
+
+@media all and (min-width: 1400px) {
+
+    .footer-right{margin-left: 25%;}
+}
+
+@media all and (min-width:1600px) {
+    .footer-right{margin-left: 35%;}
+}
+
+@media all and (min-width:1800px) {
+    .footer-right{margin-left: 40%;}
+} 

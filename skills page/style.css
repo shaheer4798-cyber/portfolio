@@ -1,0 +1,103 @@
+
+.nav-btn{
+    text-decoration: none;
+    color: white;
+}
+
+.nav-btn:hover{
+    color: rgb(0, 89, 255);
+    font-size: 102%;
+    transition: all 0.3s ease;
+}
+
+.logo-nav{
+    width: 9%;
+}
+
+ul{
+    display: flex; gap: 30%;
+    list-style: none; color: white;
+    font-size: 120%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.btn{
+    font-size: 105%;
+}
+
+.skill-1-div{
+    background-color: rgb(240, 240, 240);
+}
+
+.heading-1{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.para{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    font-weight: lighter;
+    translate: 0% -30%;
+}
+
+.para-1{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 105%; padding-right: 27%;
+}
+
+.skill-2-div{
+         background-color: rgb(0, 89, 255);
+}
+
+.skill-3-div{
+         background-color: rgb(0, 0, 0);
+}
+
+.skill-4-div{
+         background-color: rgb(0, 89, 255);
+}
+
+
+.email{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container{
+    margin-top: 20%;
+}
+
+.footer-main{
+    margin-top: 20%;
+}
+
+.footer-right{
+    margin-left: 17%;
+    width: 40%;
+}
+
+.linkedin{
+    width: 13%;
+    height: 7%;
+}
+.github{
+    width: 13%;
+    height: 5%;
+}
+.insta{
+    width: 15%;
+    height: 7%;
+    translate: -3% -7.5%;
+}
+
+
+@media all and (min-width: 1400px) {
+
+    .footer-right{margin-left: 25%;}
+}
+
+@media all and (min-width:1600px) {
+    .footer-right{margin-left: 35%;}
+}
+
+@media all and (min-width:1800px) {
+    .footer-right{margin-left: 40%;}
+} 
