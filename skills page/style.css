@@ -21,8 +21,66 @@ ul{
     font-family: Arial, Helvetica, sans-serif;
 }
 
+.dropdown{
+    display: none;
+}
+
 .btn{
     font-size: 105%;
+}
+
+
+@media all and (max-width:1290px) {
+    .nav-right-btn{
+        font-size: 100%;
+    }
+}
+
+@media all and (max-width:430px) {
+    nav{
+        width: 140%;
+    }
+    .logo-nav{
+        width: 26%;
+    }
+    ul{
+        display: none;
+    }
+    .dropdown{
+        display: inline;
+        margin-left: 19%;
+        translate: 70% 0%;
+    }
+    .nav-right-btn{
+        font-size: 100%;
+    }
+}
+
+@media all and (max-width:375px) {
+    .dropdown{
+        margin-left: 7%;
+    }
+    .nav-right-btn{
+        font-size: 90%;
+    }
+}
+
+@media all and (min-width:1600px) {
+    ul{
+        font-size: 140%;
+    }
+    .nav-right-btn{
+        font-size: 110%;
+    }
+}
+
+@media all and (min-width:1800px) {
+    ul{
+        font-size: 150%;
+    }
+    .nav-right-btn{
+        font-size: 130%;
+    }
 }
 
 .skill-1-div{
@@ -56,15 +114,52 @@ ul{
          background-color: rgb(0, 89, 255);
 }
 
-
-.email{
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
-
 .container{
     margin-top: 20%;
 }
 
+.para-3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 110%;
+    font-weight: lighter;
+    translate: 0% -30%;
+}
+
+
+
+@media all and (max-width:430px) {
+    .skills-main{
+        width: 140%;
+    }
+    .para-1{
+        padding-right: 5%;
+    }
+    .heading-1{
+        font-size: 200%;
+    }
+    .container{
+        width: 140%;
+    }
+    .para-3{
+        font-weight: normal;
+        font-size: 95%;
+        margin-left: 13%;
+        margin-top: 20%;
+    }
+}
+
+@media all and (max-width:375px) {
+    .para-3{
+        margin-top: 25%;
+        
+    }
+}
+
+
+
+.email{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
 .footer-main{
     margin-top: 20%;
 }
@@ -89,6 +184,37 @@ ul{
 }
 
 
+@media all and (max-width:430px) {
+    .footer-main{
+        width: 140%;
+    }
+    .gmail{
+    display: block;
+    }
+    .footer-right{
+        width: 60%;
+        margin-left: 0%;
+        margin-right: 40%;
+    }
+    .footer-flex{
+        flex-direction: column;
+    }
+    .copyright-and-credit{
+        flex-direction: column;
+        margin-right: 35%;
+    }
+}
+
+@media all and (max-width:375px){
+    .gmail{
+        display: block;
+    }
+    .copyright-and-credit{
+        flex-direction: column;
+        margin-right: 20%;
+    }
+}
+
 @media all and (min-width: 1400px) {
 
     .footer-right{margin-left: 25%;}
@@ -100,4 +226,5 @@ ul{
 
 @media all and (min-width:1800px) {
     .footer-right{margin-left: 40%;}
-} 
+}
+
